@@ -113,6 +113,9 @@ I believe technology is a means, not an end — what fascinates me is the proces
 
 <!--START_SECTION:waka-->
 ```text
-No coding activity recorded in the last 7 days.
+Markdown             53 mins              ████████████████████████░  96.1%
+Python               2 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   3.7%
+JSON                 0 secs               ░░░░░░░░░░░░░░░░░░░░░░░░░   0.1%
+Git                  0 secs               ░░░░░░░░░░░░░░░░░░░░░░░░░   0.1%
 ```
 <!--END_SECTION:waka-->
